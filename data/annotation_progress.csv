@@ -1,0 +1,8 @@
+patient,filename,status
+Patient_1,ACR5_1_W0_1.jpg,skipped
+Patient_1,ACR5_1_W1_2.jpg,skipped
+Patient_1,ACR5_1_W3_5.jpg,annotated
+Patient_1,ACR5_1_W3_6.jpg,annotated
+Patient_1,ACR5_1_W4_4.jpg,annotated
+Patient_1,ACR5_1_W4_6.jpg,annotated
+Patient_1,ACR5_1_W4_7.jpg,annotated
