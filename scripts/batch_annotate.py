@@ -11,7 +11,7 @@ from pathlib import Path
 # 1. PROJECT CONFIGURATION
 # =====================================================
 
-PROJECT_DIR = Path(r"C:\Users\Lenovo\breast-mri-segmentation")
+PROJECT_DIR = Path(r"D:\breast-mri-segmentation")
 
 IMAGES_DIR = PROJECT_DIR / "data" / "selection" / "choisies"
 ANNOTATIONS_DIR = PROJECT_DIR / "data" / "annotations"
